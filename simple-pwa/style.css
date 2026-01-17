@@ -1,0 +1,42 @@
+/* Body with futuristic background */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at top left, #0f2027, #203a43, #2c5364);
+    color: #fff;
+}
+
+/* Card container with neon glow */
+.card-container {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #00f0ff, 0 0 40px #00f0ff, 0 0 60px #00f0ff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-container:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px #00f0ff, 0 0 60px #00f0ff, 0 0 90px #00f0ff;
+}
+
+/* Gradient neon button */
+.btn-gradient {
+    padding: 15px 40px;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #00f0ff;
+    background: transparent;
+    box-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+    transition: all 0.3s ease;
+}
+
+.btn-gradient:hover {
+    color: #fff;
+    box-shadow: 0 0 20px #00f0ff, 0 0 40px #00f0ff, 0 0 60px #00f0ff;
+    transform: scale(1.1);
+}
